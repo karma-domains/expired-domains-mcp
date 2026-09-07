@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "domains.karma/mcp",
+  "title": "Expired Domains MCP — Karma.Domains",
+  "description": "Search expired, auction, backorder, and buy-now domains with SEO metrics. OAuth or API key.",
+  "version": "2.4.0",
+  "websiteUrl": "https://karma.domains/en/expired-domains-mcp/",
+  "repository": {
+    "url": "https://github.com/karma-domains/expired-domains-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.karma.domains/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer API key from Karma.Domains Profile → Settings (Pro). Claude/ChatGPT can use OAuth instead.",
+          "isRequired": false,
+          "isSecret": true,
+          "placeholder": "Bearer YOUR_API_KEY"
+        }
+      ]
+    }
+  ]
+}
