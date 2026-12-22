@@ -1,4 +1,6 @@
 # Expired Domains MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-karma-domains-expired-domains-mcp-026b5875/badge.svg)](https://www.tensorblock.co/mcp/servers/github-karma-domains-expired-domains-mcp-026b5875)
+
 
 Hosted **MCP server** for expired, dropping, auction, backorder, and buy-now domains — powered by [Karma.Domains](https://karma.domains). Search 400k+ daily listings with SEO metrics, Wayback history, and live domain checkers from Cursor, Claude, ChatGPT, and other MCP clients.
 
